@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.SobrePage"
+             Title="Sobre o App"
+             BackgroundColor="#F0F4FF">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0" Padding="0">
+
+            <!-- CABEÇALHO -->
+            <Frame BackgroundColor="#1A73E8"
+                   CornerRadius="0"
+                   Padding="24,40,24,30"
+                   HasShadow="False">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="ℹ️ Sobre o App"
+                           FontSize="26"
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Conheça o Hotel Estrela Azul"
+                           FontSize="14"
+                           TextColor="#BBDEFB"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <VerticalStackLayout Padding="24,28" Spacing="20">
+
+                <!-- Card: Sobre o App -->
+                <Frame BackgroundColor="White"
+                       CornerRadius="16"
+                       Padding="24"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="📱 O Aplicativo"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#1A73E8"/>
+                        <BoxView HeightRequest="1" BackgroundColor="#E3EDFF"/>
+                        <Label Text="Este aplicativo foi desenvolvido como atividade escolar usando .NET MAUI, uma tecnologia moderna da Microsoft para criar apps multiplataforma com C# e XAML."
+                               FontSize="14"
+                               TextColor="#444"
+                               LineBreakMode="WordWrap"/>
+                        <Label Text="Com ele você pode simular reservas de hotel de forma simples e intuitiva, escolhendo o tipo de quarto e as datas desejadas."
+                               FontSize="14"
+                               TextColor="#444"
+                               LineBreakMode="WordWrap"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Card: Recursos -->
+                <Frame BackgroundColor="White"
+                       CornerRadius="16"
+                       Padding="24"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="✨ Recursos do App"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#1A73E8"/>
+                        <BoxView HeightRequest="1" BackgroundColor="#E3EDFF"/>
+
+                        <Grid ColumnDefinitions="30,*" RowSpacing="10">
+                            <Label Grid.Column="0" Text="✅" FontSize="14"/>
+                            <Label Grid.Column="1" Text="Cadastro do nome do hóspede" FontSize="14" TextColor="#444"/>
+
+                            <Label Grid.Column="0" Grid.Row="1" Text="✅" FontSize="14"/>
+                            <Label Grid.Column="1" Grid.Row="1" Text="Seleção de datas com DatePicker" FontSize="14" TextColor="#444"/>
+
+                            <Label Grid.Column="0" Grid.Row="2" Text="✅" FontSize="14"/>
+                            <Label Grid.Column="1" Grid.Row="2" Text="Escolha de tipo de quarto" FontSize="14" TextColor="#444"/>
+
+                            <Label Grid.Column="0" Grid.Row="3" Text="✅" FontSize="14"/>
+                            <Label Grid.Column="1" Grid.Row="3" Text="Confirmação de reserva" FontSize="14" TextColor="#444"/>
+
+                            <Label Grid.Column="0" Grid.Row="4" Text="✅" FontSize="14"/>
+                            <Label Grid.Column="1" Grid.Row="4" Text="Navegação entre telas" FontSize="14" TextColor="#444"/>
+
+                            <Label Grid.Column="0" Grid.Row="5" Text="✅" FontSize="14"/>
+                            <Label Grid.Column="1" Grid.Row="5" Text="Design moderno e responsivo" FontSize="14" TextColor="#444"/>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Card: Tecnologias -->
+                <Frame BackgroundColor="White"
+                       CornerRadius="16"
+                       Padding="24"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="🛠️ Tecnologias Usadas"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#1A73E8"/>
+                        <BoxView HeightRequest="1" BackgroundColor="#E3EDFF"/>
+
+                        <Frame BackgroundColor="#F0F4FF" CornerRadius="10" Padding="14" HasShadow="False" BorderColor="#C5D8FF">
+                            <VerticalStackLayout Spacing="8">
+                                <Label Text="🔷  .NET MAUI" FontSize="14" TextColor="#1A73E8" FontAttributes="Bold"/>
+                                <Label Text="Framework multiplataforma da Microsoft" FontSize="13" TextColor="#666"/>
+                            </VerticalStackLayout>
+                        </Frame>
+
+                        <Frame BackgroundColor="#F0F4FF" CornerRadius="10" Padding="14" HasShadow="False" BorderColor="#C5D8FF">
+                            <VerticalStackLayout Spacing="8">
+                                <Label Text="🔷  C#" FontSize="14" TextColor="#1A73E8" FontAttributes="Bold"/>
+                                <Label Text="Linguagem de programação orientada a objetos" FontSize="13" TextColor="#666"/>
+                            </VerticalStackLayout>
+                        </Frame>
+
+                        <Frame BackgroundColor="#F0F4FF" CornerRadius="10" Padding="14" HasShadow="False" BorderColor="#C5D8FF">
+                            <VerticalStackLayout Spacing="8">
+                                <Label Text="🔷  XAML" FontSize="14" TextColor="#1A73E8" FontAttributes="Bold"/>
+                                <Label Text="Linguagem de marcação para interfaces gráficas" FontSize="13" TextColor="#666"/>
+                            </VerticalStackLayout>
+                        </Frame>
+
+                        <Frame BackgroundColor="#F0F4FF" CornerRadius="10" Padding="14" HasShadow="False" BorderColor="#C5D8FF">
+                            <VerticalStackLayout Spacing="8">
+                                <Label Text="🔷  Visual Studio 2022" FontSize="14" TextColor="#1A73E8" FontAttributes="Bold"/>
+                                <Label Text="IDE utilizada para desenvolvimento" FontSize="13" TextColor="#666"/>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Card: Sobre o Hotel -->
+                <Frame BackgroundColor="#E8F0FE"
+                       CornerRadius="16"
+                       Padding="24"
+                       HasShadow="False"
+                       BorderColor="#C5D8FF">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="🏨 Hotel Estrela Azul"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#1A73E8"/>
+                        <Label Text="Sua estadia perfeita no coração da cidade."
+                               FontSize="14"
+                               TextColor="#444"
+                               FontAttributes="Italic"/>
+                        <Label Text="📍 Av. Paulista, 1000 — São Paulo, SP"
+                               FontSize="13"
+                               TextColor="#666"/>
+                        <Label Text="📞 (11) 3000-0001"
+                               FontSize="13"
+                               TextColor="#666"/>
+                        <Label Text="📧 contato@hotelestrelazul.com.br"
+                               FontSize="13"
+                               TextColor="#666"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Botão Voltar -->
+                <Button Text="← Voltar para Início"
+                        Clicked="OnVoltarClicked"
+                        BackgroundColor="#1A73E8"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        FontSize="15"
+                        CornerRadius="12"
+                        HeightRequest="52"
+                        Margin="0,4,0,20"/>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
